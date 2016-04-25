@@ -7,3 +7,5 @@ The *Files:* variant will only reload the selected file, while the *Dir:* varian
 During the reload the current sequence filters are applied to the targets if the selected group is not in a subtree of primers or probes (that is: primers or probes are not filtered when the are inserted in the corresponding subtree). In contrast, for primer and probes a Non degenerate set of sequence variants is created for each degenerate sequence.
 
 If you really need the primes to be filtered you can move (cut and paste) the subgroup to another subtree, for example Non Target. After reLoad it, you can move it back to the original location.
+
+[return to the GUI manual](https://bitbucket.org/qPCR4vir/thdysec/wiki/GUI%20manual)
