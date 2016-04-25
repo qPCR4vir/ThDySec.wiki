@@ -1,3 +1,10 @@
+#
+## [GUI manual](https://bitbucket.org/qPCR4vir/thdysec/wiki/GUI%20manual)
+
+
+
+
+
 # Welcome
 
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
