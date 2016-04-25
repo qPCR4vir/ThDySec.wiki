@@ -1,49 +1,24 @@
-#
+# Overview
+ThDyHibr is a program for simple modeling of primers/probes hybridization on to a set of target sequences. It aim for relatively rapid and simple selection of candidate primer and probes for PCR and microarray detection and identification of RNA viruses.
+Although it don’t need the target sequences to be aligned, it can take advantage of low quality alignments (like the ones obtained by simple BLAST queries at the NCBI site) to set common coordinates for selection (and report) of the genomic region to analyze.
+The expected user is directly the biologist that need the new assay. The program need to be easy to use (with a graphical user interface - GUI) and install. Actually, no installation is need – just run the supplied executable. No modification of the computer system will occur and thus no admin right are needed.
+
+## Motivation
+I have been working on RNA virus detection by PCR since 1993, and have observed the following pattern in the workflow for new assay design:
+
+A research (which basically is a molecular biologist working with a "new" virus) decides he need a new diagnostic or screening PCR. He will collect available sequences from the NCBI GenBank site and from personal sources and build a multialignment. Taking into account this alignment and information from experiments and the published work from other authors a promising region within the genome will be chosen. Some free or commercial software will help to choose a set of primers or probes to test experimentally and to select the ones that will be further used. Among many other, some of the difficulties frequently found are:
+
+-	Too many sequences to align.
+-	Too few sequences to align.
+-	High variability (the sequences are more than 15-30 % divergent - in % of point differences) 
+-	The software only process one sequence at once.
+-	The parameters are difficult to select because they are text-based, expert-experience based, etc. (number of mismatch to allow, maximum Tm difference between primers, etc.)
+
+Due to these difficulties, a common practice has been to print the alignment and visually decide a set of candidate primers and probes, which are then partially cheeked with the software and submitted to the experiemnts.
+
+Many of these problems have been addressed by the writings and software of Santa Lucia et al. Lebers  and Kaderali et al. adapted the dynamic the dynamic programic algorithm if  
+
+
 ## [GUI manual](https://bitbucket.org/qPCR4vir/thdysec/wiki/GUI%20manual)
 
 
-
-
-
-# Welcome
-
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ git clone https://qPCR4vir@bitbucket.org/qPCR4vir/thdysec.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
