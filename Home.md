@@ -1,7 +1,7 @@
 # Overview
-ThDyHibr is a program for simple modeling of primers/probes hybridization on to a set of target sequences. It aim for relatively rapid and simple selection of candidate primer and probes for PCR and microarray detection and identification of RNA viruses.
+*ThDyHybrid* is a program for simple modeling of primers/probes hybridization on to a set of target sequences. It aim for relatively rapid and simple selection of candidate primer and probes for PCR and microarray detection and identification of RNA viruses.
 Although it do not need the target sequences to be aligned, it can take advantage of low quality alignments (like the ones obtained by simple BLAST queries at the NCBI site) to set common coordinates for selection (and report) of the genomic region to analyze.
-The expected user is directly the biologist that need the new assay. The program need to be easy to use (with a graphical user interface - GUI) and install. Actually, no installation is need – just run the supplied executable. No modification of the computer system will occur and thus no admin right are needed.
+The expected user is directly the biologist that need the new assay. The program need to be easy to use (with a graphical user interface - GUI) and install. Actually, no installation is need Â– just run the supplied executable. No modification of the computer system will occur and thus no admin right are needed.
 
 ## Motivation
 I have been working on RNA virus detection by PCR since 1993, and have observed the following pattern in the workflow for new assay design:
