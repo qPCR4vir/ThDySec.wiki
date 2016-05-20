@@ -19,6 +19,6 @@ Due to these difficulties, a common practice has been to print the alignment and
 The writings and software of Santa Lucia et al. addresses many of these problems from a stricter thermodynamic point of view. Kaderali and Lebers et al. used this knowledge to modify the dynamic programming algorithm for DNA alignment widely used.   
 
 
-## [GUI manual](https://bitbucket.org/qPCR4vir/thdysec_old/wiki/GUI%20manual)
+## [GUI manual](https://github.com/qPCR4vir/ThDySec/wiki/GUI-manual)
 
 
