@@ -27,3 +27,5 @@
 + [Phenuiviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=1980418&lvl=3&lin=f&keep=1&srchmode=1&unlock)
     - [Phlebovirus - genus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11584&lvl=3&lin=f&keep=1&srchmode=1&unlock)
       + *[Aguacate virus  - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1006583&lvl=3&lin=f&keep=1&srchmode=1&unlock)
+      + *[Candiru phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933182&lvl=3&lin=f&keep=1&srchmode=1&unlock)  (BE H 22511) . [GB 48 seq](https://www.ncbi.nlm.nih.gov/nuccore/?term=txid1933182[Organism:exp]).
+         - [Chandiru](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=629725&lvl=3&lin=f&keep=1&srchmode=1&unlock)
