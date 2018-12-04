@@ -2,7 +2,11 @@
 
 [Flaviviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11050&lvl=2&lin=f&keep=1&srchmode=1&unlock)
 - [Flavivirus - genus (arboviruses group B)](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11051&lvl=2&lin=f&keep=1&srchmode=1&unlock)
-  + *[specie: _Wesselsbron_ virus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=164416&lvl=2&lin=f&keep=1&srchmode=1&unlock) 
+  + *[_Wesselsbron_ virus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=164416&lvl=2&lin=f&keep=1&srchmode=1&unlock) 
+
+[Togaviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=11018&lvl=2&lin=f&keep=1&srchmode=1&unlock)
+- [Alphavirus - genus. Arboviruses group A](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11019&lvl=2&lin=f&keep=1&srchmode=1&unlock)
+  + *[_Middelburg virus_  - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11023&lvl=2&lin=f&keep=1&srchmode=1&unlock) (MT MP 160)
 
 [Bunyavirales - order](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=1980410&lvl=3&keep=1&srchmode=1&unlock) 
 + [Peribunyaviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980416&lvl=3&lin=f&keep=1&srchmode=1&unlock)
@@ -37,4 +41,4 @@
          - [Uukuniemi](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11591&lvl=3&lin=f&keep=1&srchmode=1&unlock)
 + [Hantaviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980413&lvl=3&lin=f&keep=1&srchmode=1&unlock)
     - [Orthohantavirus  - genus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980442&lvl=3&lin=f&keep=1&srchmode=1&unlock)
-      + [specie: Puumala orthohantavirus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980486&lvl=3&lin=f&keep=1&srchmode=1&unlock)   (Sotkamo)
+      + [specie: Puumala orthohantavirus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980486&lvl=3&lin=f&keep=1&srchmode=1&unlock)
