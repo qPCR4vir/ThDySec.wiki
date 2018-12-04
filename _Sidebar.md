@@ -9,8 +9,8 @@
   - [Orthobunyavirus - genus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11572&lvl=3&lin=f&keep=1&srchmode=1&unlock)
     - *[Akabane orthobunyavirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933178&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
     - [California encephalitis orthobunyavirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933264&lvl=3&lin=f&keep=1&srchmode=1&unlock)
-      + [California encephalitis virus + ...](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=35305&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)  
-      + [Inkoo virus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=45269&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock) 
-      + [La Crosse virus ](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11577&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
-      + *[Tahyna virus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=45270&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
+      + [California encephalitis](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=35305&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)  
+      + [Inkoo](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=45269&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock) 
+      + [La Crosse](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=11577&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
+      + *[Tahyna](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=45270&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
     - 
