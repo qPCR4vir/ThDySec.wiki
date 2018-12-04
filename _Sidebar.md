@@ -22,4 +22,4 @@
       + *[Dugbe orthonairovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980521&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
       + *[Hazara orthonairovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980522&lvl=3&lin=f&keep=1&srchmode=1&unlock)
       + [Nairobi sheep disease orthonairovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980526&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock) [GB 93 seq](https://www.ncbi.nlm.nih.gov/nuccore/?term=txid1980526[Organism:exp]])
-         - *Ganjam
+         - *[Ganjam](https://www.ncbi.nlm.nih.gov/nuccore/?term=txid1810948[Organism:noexp])
