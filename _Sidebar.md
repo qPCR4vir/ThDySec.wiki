@@ -27,9 +27,14 @@
 + [Phenuiviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=1980418&lvl=3&lin=f&keep=1&srchmode=1&unlock)
     - [Phlebovirus - genus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11584&lvl=3&lin=f&keep=1&srchmode=1&unlock)
       + *[Aguacate virus  - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1006583&lvl=3&lin=f&keep=1&srchmode=1&unlock)
-      + *[Candiru phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933182&lvl=3&lin=f&keep=1&srchmode=1&unlock)  (BE H 22511) . [GB 48 seq](https://www.ncbi.nlm.nih.gov/nuccore/?term=txid1933182[Organism:exp]).
+      + *[Candiru phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933182&lvl=3&lin=f&keep=1&srchmode=1&unlock).
          - [Chandiru](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=629725&lvl=3&lin=f&keep=1&srchmode=1&unlock)
       + *[Chagres virus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=629727&lvl=3&lin=f&keep=1&srchmode=1&unlock)
       + *[Corfou virus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=206376&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
-      + [Rift Valley fever phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933187&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock). [GB 1029 seq](https://www.ncbi.nlm.nih.gov/nuccore/?term=txid1933187[Organism:exp]).
+      + [Rift Valley fever phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933187&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock).
          - [RVFV](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11588&lvl=3&p=nuccore&lin=f&keep=1&srchmode=1&unlock)
+      + [Uukuniemi phlebovirus - specie](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1933191&lvl=3&lin=f&keep=1&srchmode=1&unlock)
+         - [Uukuniemi](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11591&lvl=3&lin=f&keep=1&srchmode=1&unlock)
++ [Hantaviridae - family](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980413&lvl=3&lin=f&keep=1&srchmode=1&unlock)
+    - [Orthohantavirus  - genus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980442&lvl=3&lin=f&keep=1&srchmode=1&unlock)
+      + [specie: Puumala orthohantavirus](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Tree&id=1980486&lvl=3&lin=f&keep=1&srchmode=1&unlock)   (Sotkamo)
